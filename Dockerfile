@@ -1,4 +1,4 @@
-FROM quay.io/keycloak/keycloak:18.0.2
+FROM quay.io/keycloak/keycloak:22.0.5
 
 # Build options. They are fixed in the image by "kc.sh build".
 ENV KC_DB=postgres
